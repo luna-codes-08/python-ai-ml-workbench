@@ -1,0 +1,48 @@
+{
+    "movies": [
+        {
+            "title": "Avengers: Endgame",
+            "genre": "action",
+            "year": "2019",
+            "rating": "4.8",
+            "imdb": "8.4",
+            "actors": "Robert Downey Jr., Chris Evans",
+            "actress": "Scarlett Johansson",
+            "country": "USA",
+            "reviews": []
+        },
+        {
+            "title": "Interstellar",
+            "genre": "drama",
+            "year": "2014",
+            "rating": "4.6",
+            "imdb": "8.6",
+            "actors": "Matthew McConaughey, Anne Hathaway",
+            "actress": "Jessica Chastain",
+            "country": "USA",
+            "reviews": []
+        },
+        {
+            "title": "IT",
+            "genre": "horror",
+            "year": "2017",
+            "rating": "4.5",
+            "imdb": "7.3",
+            "actors": "Bill Skarsgård, Jaeden Lieberher",
+            "actress": "Sophia Lillis",
+            "country": "USA",
+            "reviews": []
+        },
+        {
+            "title": "Harry Potter and the Prisoner of Azkaban",
+            "genre": "fantasy",
+            "year": "2004",
+            "rating": "4.7",
+            "imdb": "7.9",
+            "actors": "Daniel Radcliffe, Rupert Grint",
+            "actress": "Emma Watson",
+            "country": "UK",
+            "reviews": []
+        }
+    ]
+}
